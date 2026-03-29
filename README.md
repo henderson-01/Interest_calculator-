@@ -22,7 +22,6 @@ The program prompts the user for three pieces of information:
 
 It then calculates the total using the formula:
 
-
 $$Total = Investment \times (1 + \frac{Rate}{100})^{Years}$$
 
 ## 💻 How to Run
@@ -42,26 +41,24 @@ On many Linux distributions, it is best practice to use a virtual environment. Y
 1. **Open the Project Folder:** Navigate to where you saved the project folder.
 2. **Open Terminal:** Right-click on the project folder and select **"Open in Terminal"**.
 3. **Create the Virtual Environment:** Type the following command:
+
 ```bash
 python3 -m venv venv
 ```
 
+1. **Activate the Environment:** Type the following command:
 
-4. **Activate the Environment:** Type the following command:
 ```bash
 source venv/bin/activate
 ```
 
-
 > **Note:** After running this, you should see `(.venv)` appear at the start of your terminal command line. This confirms you are successfully running inside the virtual environment.
 
+1. **Run the Script:**
 
-5. **Run the Script:**
 ```bash
 python3 interest_calculator.py
 ```
-
-
 
 *(Note: You can type `deactivate` when you are finished to exit the environment.)*
 
@@ -73,5 +70,6 @@ python3 interest_calculator.py
 
 ---
 
-## ⚠️ Disclaimer 
-This is provided "as is" without warranty of any kind. I am not responsible for any damage, data loss, or issues caused by the use of this Program. **Use it at your own risk.** 
+## ⚠️ Disclaimer
+
+This is provided "as is" without warranty of any kind. I am not responsible for any damage, data loss, or issues caused by the use of this Program. **Use it at your own risk.**
