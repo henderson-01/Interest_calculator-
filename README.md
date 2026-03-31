@@ -16,9 +16,9 @@ This project was created as part of my coding journey. While it is a small scrip
 
 The program prompts the user for three pieces of information:
 
-1. The initial investment amount.
-2. The annual interest rate (%).
-3. The duration of the investment in years.
+* The initial investment amount.
+* The annual interest rate (%).
+* The duration of the investment in years.
 
 It then calculates the total using the formula:
 
@@ -38,29 +38,31 @@ python interest_calculator.py
 
 On many Linux distributions, it is best practice to use a virtual environment. You can do this easily via the desktop interface:
 
-1. **Open the Project Folder:** Navigate to where you saved the project folder.
-2. **Open Terminal:** Right-click on the project folder and select **"Open in Terminal"**.
-3. **Create the Virtual Environment:** Type the following command:
+* **Open the Project Folder:** Navigate to where you saved the project folder.
+* **Open Terminal:** Right-click on the project folder and select **"Open in Terminal"**.
+* **Create the Virtual Environment:** Type the following command:
 
 ```bash
 python3 -m venv venv
 ```
 
-1. **Activate the Environment:** Type the following command:
+**Activate the Environment:** Type the following command:
 
 ```bash
 source venv/bin/activate
 ```
 
-> **Note:** After running this, you should see `(.venv)` appear at the start of your terminal command line. This confirms you are successfully running inside the virtual environment.
+>[!NOTE]
+>After running this, you should see `(.venv)` appear at the start of your terminal command line. This confirms you are successfully running inside the virtual environment.
 
-1. **Run the Script:**
+**Run the Script:**
 
 ```bash
 python3 interest_calculator.py
 ```
 
-*(Note: You can type `deactivate` when you are finished to exit the environment.)*
+>[!TIP]
+>You can type `deactivate` when you are finished to exit the environment.
 
 ## 🧠 What I Learned
 
