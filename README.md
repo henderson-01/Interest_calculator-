@@ -43,13 +43,13 @@ On many Linux distributions, it is best practice to use a virtual environment. Y
 * **Create the Virtual Environment:** Type the following command:
 
 ```bash
-python3 -m venv venv
+python3 -m venv .venv
 ```
 
 **Activate the Environment:** Type the following command:
 
 ```bash
-source venv/bin/activate
+source .venv/bin/activate
 ```
 
 >[!NOTE]
