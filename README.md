@@ -31,7 +31,7 @@ $$Total = Investment \times (1 + \frac{Rate}{100})^{Years}$$
 Ensure you have Python installed, then simply run:
 
 ```bash
-python interest_calculator.py
+python interest_rate_calculator.py
 ```
 
 ### Linux (Recommended Method)
