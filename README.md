@@ -58,7 +58,7 @@ source .venv/bin/activate
 **Run the Script:**
 
 ```bash
-python3 interest_calculator.py
+python3 interest_rate_calculator.py
 ```
 
 >[!TIP]
